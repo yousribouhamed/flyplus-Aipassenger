@@ -8,7 +8,7 @@ import SwiftUI
 // in front of it.
 //
 // The important restraint: the assistant asks, but a **real control answers**.
-// Typing "SV117" into a chat box is worse than a labelled field — so the entry
+// Typing "AHOY117" into a chat box is worse than a labelled field — so the entry
 // card is embedded in the conversation as structured UI (§21), not as a prompt.
 // Everything from the old form is still here; it just sits inside the dialogue.
 //
@@ -33,7 +33,7 @@ struct JourneySetupView: View {
                 VStack(spacing: 18) {
                     greeting
                     entryCard
-                    BoardingPassScanCard { flightNumber = "SV117" }
+                    BoardingPassScanCard { flightNumber = "AHOY117" }
                     Color.clear.frame(height: 8)
                 }
                 .padding(.horizontal, Metric.gutter)
@@ -77,7 +77,7 @@ struct JourneySetupView: View {
         Card(padding: 15) {
             VStack(alignment: .leading, spacing: 14) {
                 field("Flight number") {
-                    TextField("e.g. SV117", text: $flightNumber)
+                    TextField("e.g. AHOY117", text: $flightNumber)
                         .font(Type.font(17, .semibold))
                         .foregroundStyle(tenant.palette.ink)
                         .textInputAutocapitalization(.characters)

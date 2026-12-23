@@ -5,7 +5,7 @@ import SwiftUI
 // §8 of the brief fixes the hierarchy of this card and calls it the most
 // important surface in the product:
 //
-//   1. Current journey    JED → LHR, SV117 · ON TIME
+//   1. Current journey    JED → LHR, AHOY117 · ON TIME
 //   2. What matters now   Boarding in 45 min · Gate 32 · 8 min walk
 //   3. Interpretation     "You're on schedule."
 //   4. Primary action     Guide me
