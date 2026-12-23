@@ -165,7 +165,7 @@ extension AirportMap {
             // — Tenancies north of the concourse
             MapNode(id: "prayer",   name: "Prayer Room",     point: CGPoint(x: 300, y: 440), floor: 2,
                     footprint: CGRect(x: 240, y: 392, width: 122, height: 96)),
-            MapNode(id: "lounge",   name: "AHOY Lounge",     point: CGPoint(x: 520, y: 440), floor: 2,
+            MapNode(id: "lounge",   name: "Alfursan Lounge", point: CGPoint(x: 520, y: 440), floor: 2,
                     footprint: CGRect(x: 452, y: 392, width: 146, height: 96)),
             MapNode(id: "shop",     name: "Duty Free",       point: CGPoint(x: 630, y: 452), floor: 2,
                     footprint: CGRect(x: 606, y: 392, width: 78, height: 96)),
@@ -263,13 +263,13 @@ extension AirportMap {
         pois: [
             POI(id: "prayer",   name: "Prayer Room",     category: .prayer,   detail: "Men's & women's, ablution facilities", dwellMinutes: 10, openNow: true),
             POI(id: "cafe",     name: "Qahwa House",     category: .food,     detail: "Saudi coffee, pastries",               dwellMinutes:  8, openNow: true),
-            POI(id: "lounge",   name: "AHOY Lounge",     category: .lounge,   detail: "Business & first · hot food, showers", dwellMinutes: 35, openNow: true),
+            POI(id: "lounge",   name: "Alfursan Lounge", category: .lounge,   detail: "SAUDIA lounge · hot food, showers",    dwellMinutes: 35, openNow: true),
             POI(id: "restroom", name: "Restrooms",       category: .restroom, detail: "Step-free access",                     dwellMinutes:  5, openNow: true),
             POI(id: "pharmacy", name: "Pharmacy",        category: .pharmacy, detail: "Travel essentials, prescriptions",     dwellMinutes:  7, openNow: true),
             POI(id: "shop",     name: "Duty Free",       category: .shopping, detail: "Perfume, gifts, electronics",          dwellMinutes: 15, openNow: true),
             POI(id: "charging", name: "Charging Point",  category: .charging, detail: "USB-C & wireless",                     dwellMinutes: 12, openNow: true),
             POI(id: "help",     name: "Information Desk",category: .help,     detail: "Airport staff, lost property",         dwellMinutes:  6, openNow: true),
-            POI(id: "gate32",   name: "Gate 32",         category: .gate,     detail: "AHOY117 to London Heathrow",           dwellMinutes:  0, openNow: true),
+            POI(id: "gate32",   name: "Gate 32",         category: .gate,     detail: "SV117 to London Heathrow",             dwellMinutes:  0, openNow: true),
             POI(id: "gate31",   name: "Gate 31",         category: .gate,     detail: "",                                     dwellMinutes:  0, openNow: true),
             POI(id: "gate30",   name: "Gate 30",         category: .gate,     detail: "",                                     dwellMinutes:  0, openNow: true),
 

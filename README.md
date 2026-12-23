@@ -28,7 +28,7 @@ xcrun simctl launch booted com.flyplus.passenger
 ## The 3-minute demo
 
 1. **Scan boarding pass** → *Continue*. No account, just a flight (§7).
-2. **Home** — JED → LHR, AHOY117 on time, boarding in 47 min, Gate 32 · 8 min walk, "You're on schedule."
+2. **Home** — JED → LHR, SV117 on time, boarding in 47 min, Gate 32 · 8 min walk, "You're on schedule."
 3. Tap **"I want to pray first"** — the hero interaction. The reply reasons about location,
    boarding time, walking time and the gate, then offers the route.
 4. **Take me there** → multi-stop navigation: You → Prayer Room (~10 min) → Gate 32, with

@@ -186,8 +186,8 @@ final class JourneyStore {
         }
 
         let flight = Flight(
-            number: "AHOY117",
-            airlineName: "AHOY",
+            number: "SV117",
+            airlineName: "SAUDIA",
             originCode: "JED", originCity: "Jeddah",
             destinationCode: "LHR", destinationCity: "London",
             status: .onTime,
